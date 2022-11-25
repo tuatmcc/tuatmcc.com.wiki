@@ -1,6 +1,6 @@
 # Welcome to the mcc-website wiki
 
-Wiki というか、開発記録というか、備忘録みたいなやつ。
+自己満な開発日記。
 
 README に全部書くとかさむのでこちらに書こうと思います。
 
