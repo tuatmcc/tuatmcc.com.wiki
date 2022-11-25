@@ -1,6 +1,6 @@
 # Welcome to the mcc-website wiki
 
-自己満な開発日記。
+開発日記。
 
 README に全部書くとかさむのでこちらに書こうと思います。
 
