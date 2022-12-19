@@ -1,13 +1,13 @@
 # 開発・メンテナンス
 
-Git 操作は VSCode についているやつと、GUIソフトを使っています。コマンドラインは使いこなせないので笑
+Git 操作は VSCode についているやつと、GUI ソフトを使っています。コマンドラインは使いこなせないので笑
 
 ## 初めに
 
 余談：自分でサイトを作るのと並行してやるとすごく知識が身に付きます。
 
 1. このリポジトリを自分のローカル環境に`clone`する。
-2. `npm install` or `npm i`で依存パッケージをインストールする。(warningがでるかも)
+2. `npm install` or `npm i`で依存パッケージをインストールする。(warning がでるかも)
 
 ## ローカルでの確認
 
@@ -15,7 +15,7 @@ Git 操作は VSCode についているやつと、GUIソフトを使ってい�
 2. ブラウザで`http://localhost:3000/`にアクセスする。 → 開発中のサイトが表示される。(ここではエクスポートされた状態ではないので、GitHub Pages で公開されているものとは微妙に異なるが、基本的には同じ)
 3. ローカルサーバーを終了するには、VSCode のターミナル等で`Ctrl + C`を押す。
 
-ちなみに、`.vscode`に設定してあるので、`F5`キーで`Next.js: debug server-side`のデバッグを実行するのでもOK。
+ちなみに、`.vscode`に設定してあるので、`F5`キーで`Next.js: debug server-side`のデバッグを実行するのでも OK。
 
 ## GitHub を使った開発の流れ
 
@@ -23,11 +23,11 @@ Git 操作は VSCode についているやつと、GUIソフトを使ってい�
 
 1. `develop`ブランチから`feature/作業内容`ブランチを作成・チェックアウトする。ブランチをリモートにプッシュする。
 2. 作業をする。作業内容をステージ・コミット・プッシュする。
-3. Pull Requestを作成する。ここで、見直したり修正したりする。reviewer に人を指定したり、discord で通知を飛ばしたりとか、適当に。
+3. Pull Request を作成する。ここで、見直したり修正したりする。reviewer に人を指定したり、discord で通知を飛ばしたりとか、適当に。
 4. `develop`ブランチにマージする。
 5. `develop`を`main`にマージする -> デプロイされる。
 
-ブランチ切って作業している間に`develop`ブランチに変更があった場合は、`develop`ブランチを自分のいる`feature/作業内容`ブランチにマージorリベースして、変更を取り込んでおく。
+ブランチ切って作業している間に`develop`ブランチに変更があった場合は、`develop`ブランチを自分のいる`feature/作業内容`ブランチにマージ or リベースして、変更を取り込んでおく。
 
 ## コードの書き方
 
@@ -35,14 +35,14 @@ Git 操作は VSCode についているやつと、GUIソフトを使ってい�
 
 どんな作業をするかによって変わりますが、例えば、新しいページを作る場合。
 
-1. `pages`フォルダに`/パス名/index.page.tsx`を作成します。ここで、ページの拡張子が`.page.tsx`であると`next.config.js`で設定しているので、URLで`/パス名`にアクセスすると今作ったページ`index.page.tsx`が表示されます。
-2. 同じ所に、`style.module.css`を作成します。`module.css`の拡張子を使うことで、Next.jsが自動でCSS Modulesを有効にしてくれます。拡張子が`page.tsx`でないので、ページとしては認識されません。
+1. `pages`フォルダに`/パス名/index.page.tsx`を作成します。ここで、ページの拡張子が`.page.tsx`であると`next.config.js`で設定しているので、URL で`/パス名`にアクセスすると今作ったページ`index.page.tsx`が表示されます。
+2. 同じ所に、`style.module.css`を作成します。`module.css`の拡張子を使うことで、Next.js が自動で CSS Modules を有効にしてくれます。拡張子が`page.tsx`でないので、ページとしては認識されません。
 3. `index.page.tsx`の基本形はこんな感じです。
 
 ```tsx
-import { FC } from 'react'
+import { FC } from 'react';
 
-import styles from './style.module.css'
+import styles from './style.module.css';
 
 const Page: FC = () => {
   return (
@@ -86,4 +86,4 @@ const Page: FC = () => {
 
 ## その他
 
-- 作業者によるばらつきを減らしたり、予期しない不具合を減らすため、`eslint`, `stylelint`, `prettier`でガッチガチにコードをチェックしています。VSCodeになんでもかんでもエラーを指摘されますが、`Ctrl + S`で保存すると自動で修正されるので、気にしなくて大丈夫です。`npm run lint`で全ファイルの修正もできます。
+- 作業者によるばらつきを減らしたり、予期しない不具合を減らすため、`eslint`, `stylelint`, `prettier`でガッチガチにコードをチェックしています。VSCode になんでもかんでもエラーを指摘されますが、`Ctrl + S`で保存すると自動で修正されるので、気にしなくて大丈夫です。`npm run lint`で全ファイルの修正もできます。
