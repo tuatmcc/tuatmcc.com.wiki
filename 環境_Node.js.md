@@ -2,7 +2,7 @@
 
 ## Node.jsとは
 
-サーバーサイドのJavaScriptの実行環境。よく混同されるのが、ブラウザ上で実行されるJavaScript。
+サーバーサイドのJavaScriptの実行環境。よく混同されるのが、ブラウザ上で実行されるJavaScript。あっちはChromeが実行しているなど。
 
 ## パッケージマネージャー
 
