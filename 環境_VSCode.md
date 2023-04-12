@@ -2,6 +2,8 @@
 
 今はすでにVSCoderではなくなってしまったが、色々書いておこうと思う。
 
+個人的にはJetBrains製のWebStormより使いやすいと思う。
+
 ## Git/GitHub
 
 おなじMicrosoftなだけあって、かなり連携されていて使いやすい。VSCodeを使うなら、GitクライアントはVSCodeビルトインのものを使えばいいだろう
